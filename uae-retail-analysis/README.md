@@ -180,9 +180,9 @@ This is a **beginner-level portfolio project** demonstrating:
 
 ## 📬 Connect
 
-Made with ❤️ by **[Your Name]**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
-- Email: your.email@example.com
+Made with ❤️ by **[Hasna Hussain]**
+- GitHub: [@your-username](https://github.com/hasnahussain)
+- LinkedIn: [your-linkedin](www.linkedin.com/in/hasna-hussain-29a631221)
+- Email: hasnahussain217@gmail.com
 
 ⭐ *If you found this useful, please star the repo!*
