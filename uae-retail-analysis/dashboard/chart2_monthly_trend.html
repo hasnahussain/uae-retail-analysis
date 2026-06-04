@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300, "strokeWidth": 0}, "axis": {"gridColor": "#EEEEEE", "labelColor": "#1A1A2E", "titleColor": "#1A1A2E"}}, "layer": [{"data": {"name": "data-3a68cb9902c9c4e97203125ac9a0d313"}, "mark": {"type": "line", "point": true, "strokeWidth": 2.5}, "encoding": {"color": {"field": "Year", "legend": {"title": "Year"}, "scale": {"range": ["#C9A84C", "#00B4D8", "#E63946"]}, "type": "nominal"}, "tooltip": [{"field": "Period", "format": "%B %Y", "title": "Month", "type": "temporal"}, {"field": "Revenue", "format": ",.0f", "type": "quantitative"}, {"field": "Year", "type": "nominal"}], "x": {"axis": {"format": "%b %Y", "labelAngle": -45}, "field": "Period", "title": "Month", "type": "temporal"}, "y": {"axis": {"format": ",.0f"}, "field": "Revenue", "title": "Revenue (AED)", "type": "quantitative"}}, "title": {"text": "Monthly Revenue Trend by Year", "fontSize": 18, "fontWeight": "bold"}}, {"data": {"name": "data-88477e9ee7b7b0d045251eb28c0fdc39"}, "mark": {"type": "text", "align": "left", "color": "#E63946", "dx": 8, "dy": -10, "fontSize": 11}, "encoding": {"text": {"field": "label", "type": "nominal"}, "x": {"field": "Period", "type": "temporal"}, "y": {"field": "Revenue", "type": "quantitative"}}}], "height": 360, "width": 700, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-3a68cb9902c9c4e97203125ac9a0d313": [{"Year": "2022", "Month": 1, "Revenue": 494602.46, "Period": "2022-01-01T00:00:00"}, {"Year": "2022", "Month": 2, "Revenue": 421246.8, "Period": "2022-02-01T00:00:00"}, {"Year": "2022", "Month": 3, "Revenue": 526148.0, "Period": "2022-03-01T00:00:00"}, {"Year": "2022", "Month": 4, "Revenue": 388730.67, "Period": "2022-04-01T00:00:00"}, {"Year": "2022", "Month": 5, "Revenue": 409090.16, "Period": "2022-05-01T00:00:00"}, {"Year": "2022", "Month": 6, "Revenue": 401141.95, "Period": "2022-06-01T00:00:00"}, {"Year": "2022", "Month": 7, "Revenue": 402896.9, "Period": "2022-07-01T00:00:00"}, {"Year": "2022", "Month": 8, "Revenue": 397615.69, "Period": "2022-08-01T00:00:00"}, {"Year": "2022", "Month": 9, "Revenue": 442304.08, "Period": "2022-09-01T00:00:00"}, {"Year": "2022", "Month": 10, "Revenue": 488168.66000000003, "Period": "2022-10-01T00:00:00"}, {"Year": "2022", "Month": 11, "Revenue": 458402.86, "Period": "2022-11-01T00:00:00"}, {"Year": "2022", "Month": 12, "Revenue": 440829.46, "Period": "2022-12-01T00:00:00"}, {"Year": "2023", "Month": 1, "Revenue": 489693.59, "Period": "2023-01-01T00:00:00"}, {"Year": "2023", "Month": 2, "Revenue": 391365.24, "Period": "2023-02-01T00:00:00"}, {"Year": "2023", "Month": 3, "Revenue": 500223.37, "Period": "2023-03-01T00:00:00"}, {"Year": "2023", "Month": 4, "Revenue": 434050.19, "Period": "2023-04-01T00:00:00"}, {"Year": "2023", "Month": 5, "Revenue": 388533.72, "Period": "2023-05-01T00:00:00"}, {"Year": "2023", "Month": 6, "Revenue": 390118.99, "Period": "2023-06-01T00:00:00"}, {"Year": "2023", "Month": 7, "Revenue": 438665.97000000003, "Period": "2023-07-01T00:00:00"}, {"Year": "2023", "Month": 8, "Revenue": 431864.64, "Period": "2023-08-01T00:00:00"}, {"Year": "2023", "Month": 9, "Revenue": 456733.66, "Period": "2023-09-01T00:00:00"}, {"Year": "2023", "Month": 10, "Revenue": 435180.86, "Period": "2023-10-01T00:00:00"}, {"Year": "2023", "Month": 11, "Revenue": 436233.2, "Period": "2023-11-01T00:00:00"}, {"Year": "2023", "Month": 12, "Revenue": 449953.12, "Period": "2023-12-01T00:00:00"}, {"Year": "2024", "Month": 1, "Revenue": 447181.83900000004, "Period": "2024-01-01T00:00:00"}, {"Year": "2024", "Month": 2, "Revenue": 419386.313, "Period": "2024-02-01T00:00:00"}, {"Year": "2024", "Month": 3, "Revenue": 506767.077, "Period": "2024-03-01T00:00:00"}, {"Year": "2024", "Month": 4, "Revenue": 407082.577, "Period": "2024-04-01T00:00:00"}, {"Year": "2024", "Month": 5, "Revenue": 439130.76, "Period": "2024-05-01T00:00:00"}, {"Year": "2024", "Month": 6, "Revenue": 348036.13800000004, "Period": "2024-06-01T00:00:00"}, {"Year": "2024", "Month": 7, "Revenue": 411253.678, "Period": "2024-07-01T00:00:00"}, {"Year": "2024", "Month": 8, "Revenue": 431059.449, "Period": "2024-08-01T00:00:00"}, {"Year": "2024", "Month": 9, "Revenue": 403875.21, "Period": "2024-09-01T00:00:00"}, {"Year": "2024", "Month": 10, "Revenue": 435634.525, "Period": "2024-10-01T00:00:00"}, {"Year": "2024", "Month": 11, "Revenue": 473292.95300000004, "Period": "2024-11-01T00:00:00"}, {"Year": "2024", "Month": 12, "Revenue": 527959.233, "Period": "2024-12-01T00:00:00"}], "data-88477e9ee7b7b0d045251eb28c0fdc39": [{"Period": "2023-03-01T00:00:00", "Revenue": 500223.37, "label": "\ud83d\udccc Ramadan 2023"}, {"Period": "2024-03-01T00:00:00", "Revenue": 506767.077, "label": "\ud83d\udccc Ramadan 2024"}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

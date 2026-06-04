@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300, "strokeWidth": 0}, "axis": {"gridColor": "#EEEEEE", "labelColor": "#1A1A2E", "titleColor": "#1A1A2E"}}, "data": {"name": "data-893098d6db6866e82a04da1457900e70"}, "mark": {"type": "bar", "cornerRadiusTopLeft": 6, "cornerRadiusTopRight": 6}, "encoding": {"color": {"field": "Emirate", "legend": null, "scale": {"range": ["#C9A84C", "#00B4D8", "#E63946", "#06D6A0", "#F4D35E", "#7B2D8B", "#F77F00", "#4CC9F0", "#2EC4B6", "#FF6B6B"]}, "type": "nominal"}, "tooltip": [{"field": "Emirate", "type": "nominal"}, {"field": "Total Revenue (AED)", "format": ",.0f", "type": "quantitative"}], "x": {"axis": {"labelAngle": -30, "labelFontSize": 13}, "field": "Emirate", "sort": "-y", "title": "Emirate", "type": "nominal"}, "y": {"axis": {"format": ",.0f"}, "field": "Total Revenue (AED)", "title": "Total Revenue (AED)", "type": "quantitative"}}, "height": 380, "title": {"text": "Total Retail Revenue by Emirate (2022\u20132024)", "color": "#1A1A2E", "fontSize": 18, "fontWeight": "bold"}, "width": 650, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-893098d6db6866e82a04da1457900e70": [{"Emirate": "Dubai", "Total Revenue (AED)": 5322519.1790000005}, {"Emirate": "Abu Dhabi", "Total Revenue (AED)": 4393466.3440000005}, {"Emirate": "Sharjah", "Total Revenue (AED)": 2397547.571}, {"Emirate": "Ajman", "Total Revenue (AED)": 1225060.858}, {"Emirate": "Ras Al Khaimah", "Total Revenue (AED)": 1143442.735}, {"Emirate": "Umm Al Quwain", "Total Revenue (AED)": 647841.38}, {"Emirate": "Fujairah", "Total Revenue (AED)": 634575.925}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

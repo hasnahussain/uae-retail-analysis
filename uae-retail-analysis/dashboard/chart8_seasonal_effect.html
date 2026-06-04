@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300, "strokeWidth": 0}, "axis": {"gridColor": "#EEEEEE", "labelColor": "#1A1A2E", "titleColor": "#1A1A2E"}}, "data": {"name": "data-d1c1cbf742177b0bef46ff1160392eff"}, "mark": {"type": "bar", "cornerRadiusTopLeft": 5, "cornerRadiusTopRight": 5}, "encoding": {"color": {"condition": {"test": "(datum.Month_Num === 3)", "value": "#E63946"}, "value": "#00B4D8"}, "tooltip": [{"field": "Month", "type": "nominal"}, {"field": "Avg Revenue", "format": ",.0f", "type": "quantitative"}], "x": {"axis": {"labelAngle": -30}, "field": "Month", "sort": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "title": "Month", "type": "nominal"}, "y": {"field": "Avg Revenue", "title": "Avg Revenue per Transaction (AED)", "type": "quantitative"}}, "height": 360, "title": {"text": "Average Revenue by Month \u2014 Ramadan Peak (Red = March)", "fontSize": 16, "fontWeight": "bold"}, "width": 680, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-d1c1cbf742177b0bef46ff1160392eff": [{"Month": "January", "Month_Num": 1, "Avg Revenue": 1360.7204268060837}, {"Month": "February", "Month_Num": 2, "Avg Revenue": 1191.4877688588008}, {"Month": "March", "Month_Num": 3, "Avg Revenue": 1464.3156131805156}, {"Month": "April", "Month_Num": 4, "Avg Revenue": 1119.0750109190171}, {"Month": "May", "Month_Num": 5, "Avg Revenue": 1059.7726135389887}, {"Month": "June", "Month_Num": 6, "Avg Revenue": 1019.9615738585496}, {"Month": "July", "Month_Num": 7, "Avg Revenue": 1085.6295909878681}, {"Month": "August", "Month_Num": 8, "Avg Revenue": 1088.549031951641}, {"Month": "September", "Month_Num": 9, "Avg Revenue": 1196.430624426079}, {"Month": "October", "Month_Num": 10, "Avg Revenue": 1234.3179336966393}, {"Month": "November", "Month_Num": 11, "Avg Revenue": 1267.7748035217794}, {"Month": "December", "Month_Num": 12, "Avg Revenue": 1322.2197698042871}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
